@@ -26,6 +26,10 @@ public class StudentController {
 	public ResponseStructure<Student> saveStudent(@RequestBody Student student){
 		return studentService.saveStudent(student);
 	}
+	@PostMapping("/student")
+	public ResponseStructure<Student> saveStudent(@RequestBody Student student){
+		return studentService.saveStudent(student);
+	}
 	
 	// get student by id
 	@GetMapping("/student/{id}")
