@@ -22,7 +22,7 @@ public class StudentController {
 	StudentService studentService;
 	
 	// save student
-	@PostMapping("/student")
+	@PostMapping("/st")
 	public ResponseStructure<Student> saveStudent(@RequestBody Student student){
 		return studentService.saveStudent(student);
 	}
