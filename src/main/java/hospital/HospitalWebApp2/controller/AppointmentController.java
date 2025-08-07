@@ -14,9 +14,11 @@ import jakarta.servlet.http.HttpSession;
 
 @Controller
 public class AppointmentController {
-
+//hellooo
     @Autowired
     private AppointmentService appointmentService;
+    @Autowired
+    private AppointmentService appointmentService1;
 
     @Autowired
     private DoctorAppointmentService doctorService;
